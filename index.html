@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranjal Singh</title>
+<meta name="description" content="Pranjal Singh: M.S. Computer Science at the University at Buffalo. Software engineer, algorithms researcher and machine learning researcher. Looking for Summer 2027 internships.">
+<meta property="og:title" content="Pranjal Singh">
+<meta property="og:description" content="M.S. Computer Science at the University at Buffalo. Software engineer, algorithms and ML researcher.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: the page a recruiter opens from LinkedIn, confident and warm
+   IDEA a transit authority's line map and route planner: his work is routing, his career is a line with stations
+   PICTURE a live route plan for maintenance teams leaving one depot (his research) in the hero; the career line map below it
+   COLOUR deep green #00463c field, lime-white #e6f5c8, signal coral #ff6f59 for what's next, mint #7fd8bf and sun #ffd166 as route colours
+   TYPE Inter Tight 800/700 for headings + Inter for text
+   LAYOUT laptop: name and intro left, route plan right, stat strip across; phone: name, plan, buttons, stats in two columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1512);--ink:light-dark(#0f1f1b,#e7efec);--soft:light-dark(#4c5e58,#a8bab3);--line:light-dark(#dfe7e3,#22322d);--panel:light-dark(#f2f7f4,#111e1a);--card:light-dark(#ffffff,#13211d);--deep:light-dark(#00463c,#86e0c6);--tag:light-dark(#e6f5c8,#1b3a30);--tagink:light-dark(#00463c,#d3f1e5);--g:#00463c;--g2:#002e27;--lime:#e6f5c8;--coral:#ff6f59;--mint:#7fd8bf;--sun:#ffd166;--shadow:light-dark(0 1px 2px rgba(0,40,30,.06),0 1px 2px rgba(0,0,0,.4))}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,44px);font-weight:800;margin-bottom:10px}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px}
+a{color:var(--deep);text-underline-offset:3px}
+img,svg{max-width:100%}
+.band{padding-block:clamp(48px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{color:var(--soft);font-size:18px;max-width:62ch;margin-bottom:36px}
+.alt{background:var(--panel)}
+
+nav.top{position:sticky;top:0;z-index:20;background:rgba(0,46,39,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);color:#fff;border-bottom:1px solid rgba(230,245,200,.12)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:"Inter Tight",sans-serif;font-weight:700;font-size:18px;white-space:nowrap}
+.mono{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--lime);color:var(--g);font-weight:800;font-size:15px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:#d9ecd0;text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 12px;border-radius:7px}
+.links a:hover,.links a:focus-visible{background:rgba(230,245,200,.12);color:#fff;outline:none}
+
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% 10%,#0a5d50 0%,transparent 60%),linear-gradient(160deg,#00463c 0%,#002e27 100%);color:#fff;overflow:hidden;padding-bottom:clamp(96px,9vw,130px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(230,245,200,.10) 1px,transparent 1.2px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000 30%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent 100%)}
+.hero .wrap{position:relative}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.open{display:inline-flex;align-items:center;gap:10px;background:rgba(255,111,89,.14);border:1px solid rgba(255,111,89,.5);color:#ffd6cf;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:22px}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(255,111,89,.7);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,111,89,.7)}80%,100%{box-shadow:0 0 0 12px rgba(255,111,89,0)}}
+.hero h1{font-size:clamp(52px,8vw,96px);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.hero h1 span{color:var(--lime)}
+.role{font-family:"Inter Tight",sans-serif;font-size:clamp(19px,2vw,23px);font-weight:600;color:var(--lime);margin:18px 0 14px}
+.hero p.intro{color:#cfe3d8;font-size:17px;max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid rgba(230,245,200,.55);color:#fff;transition:transform .15s,background .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.fill{background:var(--lime);color:var(--g);border-color:var(--lime)}
+.btn:hover{transform:translateY(-2px);background:rgba(230,245,200,.12)}
+.btn.fill:hover{background:#f2fbe0}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.mail{font-size:14px;color:#a9cfc1;margin-top:12px}
+.plan{position:relative;border-radius:18px;background:linear-gradient(180deg,rgba(0,30,25,.55),rgba(0,30,25,.25));border:1px solid rgba(230,245,200,.16);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);overflow:hidden}
+.plan .fig{position:relative;height:clamp(300px,34vw,420px)}
+.plan .fig svg{position:absolute;inset:0;width:100%;height:100%}
+.plan figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border-top:1px solid rgba(230,245,200,.12);font-size:13px;color:#a9cfc1}
+.plan figcaption b{color:#fff;font-weight:600}
+.key{display:flex;gap:12px;flex-wrap:wrap}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{width:14px;height:4px;border-radius:2px;display:inline-block}
+
+.stats{position:relative;z-index:2;margin:calc(-1 * clamp(64px,7vw,90px)) auto 0;max-width:1200px;padding:0 max(5vw,16px)}
+.stats .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px -25px rgba(0,50,40,.35);overflow:hidden}
+.stats .row div{padding:22px 24px;border-left:1px solid var(--line)}
+.stats .row div:first-child{border-left:0}
+.stats strong{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(30px,3.4vw,42px);font-weight:800;color:var(--deep);line-height:1;white-space:nowrap}
+.stats span{display:block;font-size:14px;color:var(--soft);margin-top:8px;line-height:1.4}
+
+.line{background:var(--lime);color:#0f2a23}
+:root[data-theme=dark] .line{background:#16302a;color:#e6f5c8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .line{background:#16302a;color:#e6f5c8}}
+.line h2{color:inherit}
+.line .lead{color:inherit;opacity:.78}
+.stops{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));position:relative}
+.stops::before{content:"";position:absolute;left:6.25%;right:0;top:50%;height:10px;margin-top:-5px;background:linear-gradient(90deg,var(--g) 0 87%,transparent 87%);border-radius:5px}
+.stops::after{content:"";position:absolute;right:0;width:13%;top:50%;margin-top:-2px;border-top:4px dashed var(--coral)}
+.stop{position:relative;height:300px}
+.stop .dot{position:absolute;top:50%;left:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:#fff;border:6px solid var(--g);z-index:1}
+.stop.big .dot{width:36px;height:36px;margin:-18px 0 0 -18px;border-width:8px}
+.stop.next .dot{border-color:var(--coral);animation:pulse 2.2s ease-out infinite}
+.stop .lbl{position:absolute;left:50%;transform:translateX(-50%);width:min(160px,13vw);text-align:center;font-size:14px;line-height:1.35}
+.stop .lbl i{display:block;font-style:normal;font-weight:700;font-size:13px;opacity:.7;margin-bottom:2px}
+.stop .lbl b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px;font-weight:700;margin-bottom:2px}
+.stop:nth-child(odd) .lbl{bottom:calc(50% + 26px)}
+.stop:nth-child(even) .lbl{top:calc(50% + 26px)}
+.stop.next .lbl b{color:#d6452f}
+:root[data-theme=dark] .stop.next .lbl b{color:#ff8f7d}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,3vw,32px);box-shadow:var(--shadow)}
+.panel h3{font-size:24px;margin-bottom:14px}
+.items{list-style:none;padding:0;margin:0}
+.items li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.items li:first-child{border-top:0;padding-top:4px}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--tag);display:grid;place-items:center}
+.ico svg{width:22px;height:22px;stroke:var(--tagink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.items b{display:block;margin-bottom:2px}
+.items span{color:var(--soft);font-size:15px}
+
+.tl{position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:2px;background:linear-gradient(var(--deep),color-mix(in srgb,var(--deep) 25%,transparent))}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px);margin-bottom:20px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.job:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(0,60,50,.4)}
+.job::before{content:"";position:absolute;left:-32px;top:30px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--deep)}
+.jhead{display:flex;justify-content:space-between;align-items:flex-start;gap:8px 20px;flex-wrap:wrap}
+.org{display:flex;gap:14px;align-items:center}
+.logo{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-family:"Inter Tight",sans-serif;font-weight:800;font-size:16px;color:#fff}
+.jrole{font-weight:600;color:var(--deep);font-size:15px}
+.when{font-size:14px;font-weight:600;background:var(--tag);color:var(--tagink);padding:5px 12px;border-radius:999px;white-space:nowrap}
+.where{font-size:14px;color:var(--soft)}
+ul.b{margin:16px 0 0;padding-left:20px}
+ul.b li{margin-bottom:7px}
+ul.b li::marker{color:var(--deep)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{background:var(--tag);color:var(--tagink);font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px}
+
+.research{background:linear-gradient(160deg,#00463c,#002e27);color:#fff}
+.research h2{color:#fff}
+.research .lead{color:#cfe3d8}
+.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.feature p{color:#dcebe4}
+.method{display:grid;gap:12px;margin:22px 0}
+.method>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;background:rgba(230,245,200,.06);border:1px solid rgba(230,245,200,.14);border-radius:12px;padding:14px 16px}
+.method i{font-style:normal;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-weight:800;font-family:"Inter Tight",sans-serif;color:var(--g)}
+.method b{display:block;color:#fff}
+.method span{font-size:15px;color:#cfe3d8}
+.research .tags span{background:rgba(230,245,200,.12);color:var(--lime)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs div{background:rgba(0,20,16,.35);border:1px solid rgba(230,245,200,.16);border-radius:14px;padding:20px}
+.figs strong{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(32px,4vw,48px);font-weight:800;line-height:1;color:var(--lime);white-space:nowrap}
+.figs div:nth-child(4) strong{color:var(--sun)}
+.figs span{display:block;font-size:14px;color:#cfe3d8;margin-top:10px;line-height:1.45}
+.bars{margin-top:12px;background:rgba(0,20,16,.35);border:1px solid rgba(230,245,200,.16);border-radius:14px;padding:18px 20px}
+.bars h3{font-size:16px;color:#fff;margin-bottom:12px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:14px;margin-bottom:8px;color:#dcebe4}
+.bar .tr{height:14px;background:rgba(230,245,200,.1);border-radius:7px;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:7px}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:13px;color:#a9cfc1;margin-top:12px}
+
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px -24px rgba(0,60,50,.45)}
+.art{height:150px;background:#00463c;position:relative}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.cbody{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.cbody .meta{font-size:14px;color:var(--soft);margin:4px 0 12px}
+.cbody p{font-size:15.5px}
+.go{margin-top:auto;padding-top:14px;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+.go:hover{text-decoration:underline}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.mini .cbody{padding:20px 24px}
+
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.school{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start}
+.school .logo{width:64px;height:64px;font-size:20px;border-radius:16px}
+.school .meta{color:var(--deep);font-weight:600;font-size:15px;margin:4px 0 6px}
+.awards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.award{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.award strong{display:block;font-family:"Inter Tight",sans-serif;font-size:34px;font-weight:800;color:var(--deep);line-height:1}
+.award span{display:block;font-size:14px;color:var(--soft);margin-top:8px;line-height:1.4}
+
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.term h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.term h3 i{width:12px;height:12px;border-radius:50%;flex:none}
+.term li{padding:12px 0;border-top:1px solid var(--line)}
+.term li:first-child{border-top:0}
+.term li b{display:block;font-size:15.5px}
+.term li span{font-size:14px;color:var(--soft)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.sk h3{font-size:17px;margin-bottom:12px}
+.sk .tags{margin-top:0}
+
+footer{background:linear-gradient(160deg,#00463c,#002e27);color:#fff;position:relative;overflow:hidden}
+footer h2{color:#fff;font-size:clamp(36px,5vw,60px)}
+footer p{color:#cfe3d8;font-size:18px;max-width:56ch}
+footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;border-top:1px solid rgba(230,245,200,.14)}
+
+@media(max-width:980px){.hgrid,.feature{grid-template-columns:minmax(0,1fr)}.terms{grid-template-columns:minmax(0,1fr)}.awards{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .row{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .row div:nth-child(3){border-left:0}.stats .row div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:860px){
+.stops{grid-template-columns:minmax(0,1fr)}
+.stops::before{left:15px;right:auto;top:14px;bottom:60px;width:8px;height:auto;margin:0;background:var(--g)}
+.stops::after{left:18px;right:auto;width:0;top:auto;bottom:14px;height:46px;border-top:0;border-left:4px dashed var(--coral)}
+.stop{height:auto;min-height:70px;padding:0 0 16px 56px}
+.stop .dot,.stop.big .dot{top:14px;left:19px}
+.stop .lbl,.stop:nth-child(odd) .lbl,.stop:nth-child(even) .lbl{position:static;transform:none;width:auto;text-align:left}
+.two,.cards,.mini,.edu{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){.org .logo{display:none}nav.top .wrap{flex-wrap:wrap;gap:2px}.links{margin-left:-12px;width:calc(100% + 12px)}.tl{padding-left:26px}.job::before{left:-27px}.tl::before{left:6px}.bar{grid-template-columns:84px minmax(0,1fr) 56px}.lead{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Sections"><div class="wrap">
+<a class="brand" href="#top"><span class="mono">PS</span>Pranjal Singh</a>
+<div class="links">
+<a href="#journey">Journey</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#courses">Courses</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<header class="hero band" id="top"><div class="wrap hgrid">
+<div>
+<div class="open"><span class="pulse"></span>Open to Summer 2027 internships</div>
+<h1>Pranjal <span>Singh</span></h1>
+<div class="role">Software engineer · Algorithms and ML researcher</div>
+<p class="intro">M.S. Computer Science student at the University at Buffalo. I spent two years building enterprise banking software at Infosys Finacle, and I now research optimization algorithms and speech machine learning.</p>
+<div class="btns">
+<a class="btn fill" href="mailto:psingh68@buffalo.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+<a class="btn" href="https://linkedin.com/in/alogicgeek"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5Z"/></svg>LinkedIn</a>
+<a class="btn" href="https://github.com/pranj-mach"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
+</div>
+<div class="mail">psingh68@buffalo.edu · Buffalo, NY</div>
+</div>
+<figure class="plan" style="margin:0">
+<div class="fig" id="plan" role="img" aria-label="Illustration: four maintenance team routes leaving one depot and visiting every sensor node, the kind of routing problem I research"></div>
+<figcaption><b>Routing teams from one depot, the problem I research</b><span class="key"><span><i style="background:#e6f5c8"></i>Team 1</span><span><i style="background:#ff6f59"></i>Team 2</span><span><i style="background:#7fd8bf"></i>Team 3</span><span><i style="background:#ffd166"></i>Team 4</span></span></figcaption>
+</figure>
+</div></header>
+
+<div class="stats"><div class="row">
+<div><strong>2 years</strong><span>building banking software at Infosys Finacle</span></div>
+<div><strong>1,000+</strong><span>DSA and competitive-programming problems solved</span></div>
+<div><strong>3.9%</strong><span>from the proven optimum in my routing research</span></div>
+<div><strong>168</strong><span>GRE Quantitative (319/340 overall)</span></div>
+</div></div>
+
+<section class="band" id="now"><div class="wrap two">
+<div class="panel">
+<h3>What I'm working on now</h3>
+<ul class="items">
+<li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="15" r="2"/><path d="M6.5 17.5 11 6.8M13.6 6.2l4.4 7.2M7 19h10"/></svg></span><div><b>Campus sensor routing research</b><span>Leading my project with Prof. Kelin Luo, aiming for a conference paper. Poster at UB Demo Day in December 2026 and a faculty presentation in January 2027.</span></div></li>
+<li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></svg></span><div><b>Audio ML research team</b><span>Studying speech through waveforms and mel spectrograms, how noise at different SNR levels changes them, and how text-to-speech, voice conversion and voice cloning differ.</span></div></li>
+<li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><div><b>BackMe</b><span>Co-founding an income-share scholarship startup with a team of four.</span></div></li>
+</ul>
+</div>
+<div class="panel">
+<h3>What I'm looking for</h3>
+<ul class="items">
+<li><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><div><b>Summer 2027 internships</b><span>Software engineering, machine learning or applied research roles in the US.</span></div></li>
+<li><span class="ico"><svg viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></span><div><b>Strongest in</b><span>Data structures and algorithms in C++, backend systems, optimization with LP and Gurobi, and Python for ML and data pipelines.</span></div></li>
+<li><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3z"/></svg></span><div><b>What I bring</b><span>Two years shipping features in a large production codebase, plus research habits: reading papers closely, testing claims in code, and writing results up clearly.</span></div></li>
+</ul>
+</div>
+</div></section>
+
+<section class="band line" id="journey"><div class="wrap">
+<h2>My route so far</h2>
+<p class="lead">From Ballia, India to Buffalo, New York. Every station is a step I took; the dashed line is where I'm headed next.</p>
+<ol class="stops" id="stops"></ol>
+</div></section>
+
+<section class="band alt" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<p class="lead">Research at UB, an AI internship, and two years in industry. Most recent first.</p>
+<div class="tl" id="jobs"></div>
+</div></section>
+
+<section class="band research" id="research"><div class="wrap">
+<h2>Featured research: campus sensor routing</h2>
+<p class="lead">How few maintenance teams does it take to service every sensor on UB North Campus, and which routes should they walk?</p>
+<div class="feature">
+<div>
+<p>I modeled UB North Campus as a walking network built from the campus map, with buildings as sensor nodes and one parking-lot depot. Every team starts and ends at the depot and works at most 120 minutes. The goal is to minimize walking time plus service time plus a fixed cost for each team hired.</p>
+<div class="method">
+<div><i style="background:#e6f5c8">1</i><div><b>Greedy heuristic</b><span>Each team walks to the nearest building it can still serve in time.</span></div></div>
+<div><i style="background:#7fd8bf">2</i><div><b>Arc and time-flow LP, solved exactly with Gurobi</b><span>A polynomial-size linear program, run as an integer program to get near-optimal routes and a proven lower bound.</span></div></div>
+<div><i style="background:#ffd166">3</i><div><b>LP rounding from the Rockel-Wolff (2024) paper</b><span>Round the LP at a 2/3 threshold, then chain and split the result into routes that fit the time limit.</span></div></div>
+</div>
+<p>I also built a Streamlit web app that turns the campus map into the routing network and shows all three methods side by side.</p>
+<div class="tags"><span>Python</span><span>Gurobi</span><span>Linear programming</span><span>Integer programming</span><span>Approximation algorithms</span><span>Graph algorithms</span><span>Streamlit</span></div>
+</div>
+<div>
+<div class="figs">
+<div><strong>3.9%</strong><span>Gurobi's integer solution from the proven optimum</span></div>
+<div><strong>9 vs 10</strong><span>teams needed, Gurobi vs. greedy</span></div>
+<div><strong>5.6%</strong><span>lower total cost than greedy on the campus instance</span></div>
+<div><strong>≤ 0.1 s</strong><span>for LP rounding vs. about 30 min for Gurobi, within 0.5–1.6% of its cost</span></div>
+</div>
+<div class="bars">
+<h3>Total cost on the campus instance (lower is better)</h3>
+<div id="costbars"></div>
+</div>
+<p class="note">From my own runs on synthetic campus data. Cost is walking plus service minutes plus 60 per team. The 0.5–1.6% figure is from 3 randomized instances.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Things I have built, from big data pipelines to neural networks written from scratch.</p>
+<div class="cards" id="cards"></div>
+<div class="mini" id="mini"></div>
+</div></section>
+
+<section class="band" id="education"><div class="wrap">
+<h2>Education</h2>
+<p class="lead">Electronics engineering first, then computer science.</p>
+<div class="edu">
+<div class="panel school"><span class="logo" style="background:#005bbb">UB</span><div><h3>University at Buffalo, SUNY</h3><div class="meta">M.S. Computer Science · Aug 2026 – Feb 2028 (expected)</div><p>Buffalo, NY. AI and machine learning track, with research in Prof. Kelin Luo's algorithms lab and on the audio ML team.</p></div></div>
+<div class="panel school"><span class="logo" style="background:#7a1f2b">LN</span><div><h3>The LNM Institute of Information Technology</h3><div class="meta">B.Tech. Electronics and Communication Engineering · 2017 – 2021</div><p>Jaipur, India.</p></div></div>
+</div>
+<div class="awards" id="awards"></div>
+</div></section>
+
+<section class="band alt" id="courses"><div class="wrap">
+<h2>Courses</h2>
+<p class="lead">My M.S. coursework at UB, following the AI and machine learning track.</p>
+<div class="terms" id="terms"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="lead">Tools I have used in real projects.</p>
+<div class="skills" id="skillgrid"></div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<p>I'm open to Summer 2027 internships and research collaborations. Email is the fastest way to reach me.</p>
+<div class="btns">
+<a class="btn fill" href="mailto:psingh68@buffalo.edu">psingh68@buffalo.edu</a>
+<a class="btn" href="https://linkedin.com/in/alogicgeek">LinkedIn</a>
+<a class="btn" href="https://github.com/pranj-mach">GitHub</a>
+<a class="btn" href="https://medium.com/@pranjal.singh2303">Medium</a>
+</div>
+<div class="fine">Pranjal Singh · Buffalo, NY · Updated December 2026</div>
+</div></footer>
+
+<script>
+{
+const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS='http://www.w3.org/2000/svg';
+
+/* hero route plan */
+const plan=document.getElementById('plan');
+const cols=['#e6f5c8','#ff6f59','#7fd8bf','#ffd166'];
+const drawPlan=()=>{
+const W=plan.clientWidth,H=plan.clientHeight;if(!W||!H)return;
+let s=11;const r=()=>(s=s*16807%2147483647)/2147483647;
+const n=W<520?20:30,dx=W*0.5,dy=H*0.88;
+const pts=[];let tries=0;
+while(pts.length<n&&tries<3000){tries++;
+const x=W*0.07+r()*W*0.86,y=H*0.08+r()*H*0.66;
+if(pts.every(p=>Math.hypot(p.x-x,p.y-y)>Math.min(W,H)*0.085))pts.push({x,y,a:Math.atan2(y-dy,x-dx)});}
+pts.sort((p,q)=>p.a-q.a);
+const k=4,per=Math.ceil(pts.length/k),routes=[];
+for(let i=0;i<k;i++){
+const g=pts.slice(i*per,(i+1)*per);const ord=[];let cx=dx,cy=dy;
+while(g.length){let bi=0,bd=1e9;g.forEach((p,j)=>{const d=Math.hypot(p.x-cx,p.y-cy);if(d<bd){bd=d;bi=j}});const p=g.splice(bi,1)[0];ord.push(p);cx=p.x;cy=p.y;}
+routes.push(ord);}
+let out='';
+for(let gx=0;gx<W;gx+=32)out+=`<line x1="${gx}" y1="0" x2="${gx}" y2="${H}" stroke="rgba(230,245,200,.05)"/>`;
+for(let gy=0;gy<H;gy+=32)out+=`<line x1="0" y1="${gy}" x2="${W}" y2="${gy}" stroke="rgba(230,245,200,.05)"/>`;
+const paths=routes.map(ord=>{const P=[[dx,dy],...ord.map(p=>[p.x,p.y]),[dx,dy]];return 'M'+P.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')});
+paths.forEach((d,i)=>{out+=`<path d="${d}" fill="none" stroke="${cols[i]}" stroke-opacity=".18" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path id="rt${i}" d="${d}" fill="none" stroke="${cols[i]}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`});
+routes.forEach((ord,i)=>ord.forEach(p=>{out+=`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="7" fill="#002e27" stroke="${cols[i]}" stroke-width="3"/><circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="2.2" fill="${cols[i]}"/>`}));
+out+=`<rect x="${dx-17}" y="${dy-17}" width="34" height="34" rx="9" fill="#e6f5c8" stroke="#002e27" stroke-width="3"/><path d="M${dx-7} ${dy+6}v-9l7-5 7 5v9z" fill="#00463c"/>`;
+out+=`<text x="${dx+26}" y="${dy+5}" font-size="13" font-weight="600" fill="#e6f5c8" font-family="Inter,sans-serif">Depot</text>`;
+if(!reduce)paths.forEach((d,i)=>{out+=`<circle r="6" fill="#fff" stroke="${cols[i]}" stroke-width="3"><animateMotion dur="${10+i*1.7}s" repeatCount="indefinite" begin="${-i*2.3}s" path="${d}"/></circle>`});
+plan.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" aria-hidden="true">${out}</svg>`;
+};
+const planObs=new ResizeObserver(drawPlan);planObs.observe(plan);
+
+/* journey line */
+const stops=[
+{y:"2017",t:"LNMIIT, Jaipur",s:"B.Tech in Electronics and Communication"},
+{y:"2021",t:"Graduated",s:"B.Tech completed"},
+{y:"Mar 2022",t:"EdgeVerve",s:"Associate Product Developer, Infosys Finacle"},
+{y:"Oct 2023",t:"Promoted",s:"Product Developer"},
+{y:"Dec 2024",t:"IIIT Allahabad",s:"AI research intern"},
+{y:"Aug 2026",t:"University at Buffalo",s:"M.S. Computer Science, plus research in the Luo lab and on the audio ML team",big:1},
+{y:"Dec 2026",t:"Demo Day",s:"Routing research poster"},
+{y:"Summer 2027",t:"Next stop",s:"Software engineering or ML internship",next:1}
+];
+document.getElementById('stops').innerHTML=stops.map(p=>`<li class="stop${p.big?' big':''}${p.next?' next':''}"><span class="dot"></span><span class="lbl"><i>${p.y}</i><b>${p.t}</b>${p.s}</span></li>`).join('');
+
+/* experience */
+const jobs=[
+{w:"Oct 2026 – Present",h:"Algorithm Research Lab, University at Buffalo",p:"Buffalo, NY",r:"Research Assistant with Prof. Kelin Luo",c:"#005bbb",m:"UB",b:[
+"Leading the campus sensor routing project (featured below) in combinatorial optimization, aiming for a conference paper.",
+"Implemented the Rockel-Wolff (2024) capacitated tree cover 3-approximation end to end: a greedy LP solver with union-find, 2/3-threshold rounding and tree splitting.",
+"Found that the paper's first-fit split could violate load limits, designed a hybrid splitting method, and presented my analysis and code to Prof. Luo."],t:["Python","Linear programming","Approximation algorithms","Gurobi"]},
+{w:"Dec 2026 – Present",h:"Audio ML Research Team, University at Buffalo",p:"Buffalo, NY",r:"Research Member, speech and audio ML",c:"#0a7d6b",m:"AU",b:[
+"Analyzing speech with waveforms and mel spectrograms in Python, and measuring how noise added at controlled signal-to-noise ratios changes both.",
+"Studying text-to-speech, voice conversion and voice cloning, and presenting how they differ to the team."],t:["Python","NumPy","Audio processing"]},
+{w:"Dec 2024 – May 2025",h:"Indian Institute of Information Technology Allahabad",p:"Prayagraj, India",r:"AI Research Intern (part-time, faculty-supervised)",c:"#3d4e9c",m:"IIIT",b:[
+"Built Python prototypes for agentic AI and PDF-based retrieval-augmented generation (RAG) workflows with FastAPI and LLM tools.",
+"Supported experiments and technical documentation for a SAFE AI research submission."],t:["Python","FastAPI","LLMs","RAG","Agentic AI"]},
+{w:"Mar 2022 – Apr 2024",h:"EdgeVerve Systems (Infosys Finacle)",p:"Bengaluru, India",r:"Product Developer (Oct 2023 – Apr 2024) · Associate Product Developer (Mar 2022 – Sep 2023)",c:"#c0392b",m:"EV",b:[
+"Developed and maintained full-stack features for Finacle Wealth Management, an enterprise banking platform used by financial institutions worldwide.",
+"Implemented backend, database, UI and batch-processing changes for mutual-fund workflows, including IPO subscription and exit-load functionality.",
+"Promoted after 19 months; mentored 2 new joiners and worked with QA engineers and business analysts through design, testing, deployment and production support in Agile releases."],t:["C/C++","Oracle SQL","Unix","JavaScript","Python"]}
+];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div class="jhead"><div class="org"><span class="logo" style="background:${j.c};font-size:${j.m.length>2?13:16}px">${j.m}</span><div><h3>${j.h}</h3><div class="jrole">${j.r}</div><div class="where">${j.p}</div></div></div><span class="when">${j.w}</span></div><ul class="b">${j.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${j.t.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+/* cost bars */
+const costs=[["Greedy",1656.6,"#e6f5c8"],["LP rounding",1653.4,"#ffd166"],["Gurobi",1563.6,"#7fd8bf"]];
+const cmax=1700,cmin=1400;
+document.getElementById('costbars').innerHTML=costs.map(c=>`<div class="bar"><span>${c[0]}</span><span class="tr"><i style="width:${((c[1]-cmin)/(cmax-cmin)*100).toFixed(1)}%;background:${c[2]}"></i></span><em>${c[1].toLocaleString('en-US',{maximumFractionDigits:0})}</em></div>`).join('')+`<div class="bar" style="margin-top:4px;opacity:.8"><span>Lower bound</span><span class="tr"><i style="width:${((1503-cmin)/(cmax-cmin)*100).toFixed(1)}%;background:transparent;border:2px dashed #e6f5c8"></i></span><em>1,503</em></div><div class="note" style="margin-top:6px">Bars start at 1,400 to make the gaps visible.</div>`;
+
+/* project art */
+const art={
+insurance:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';[["#c98a52",28,"Bronze"],["#c9d2d6",64,"Silver"],["#e9c46a",100,"Gold"]].forEach((l,i)=>{o+=`<rect x="${40+i*14}" y="${l[1]}" width="${300-i*28}" height="26" rx="8" fill="${l[0]}" opacity="${.85+i*.05}"/><text x="${54+i*14}" y="${l[1]+18}" font-size="13" font-weight="700" fill="#1b1b1b" font-family="Inter,sans-serif">${l[2]}</text>`});for(let i=0;i<9;i++)o+=`<circle cx="${352-i*4}" cy="${20+i*14}" r="3" fill="#e6f5c8" opacity="${.3+i*.07}"/>`;return o},
+dl:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';const L=[[4,70],[6,160],[6,240],[2,330]];const P=L.map(([c,x])=>Array.from({length:c},(_,i)=>[x,75+(i-(c-1)/2)*22]));for(let a=0;a<P.length-1;a++)P[a].forEach(p=>P[a+1].forEach(q=>{o+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="#7fd8bf" stroke-opacity=".28"/>`}));P.forEach((col,a)=>col.forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="${a==3?'#ff6f59':'#00463c'}" stroke="#e6f5c8" stroke-width="2.5"/>`}));return o},
+backme:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';[30,46,58,76,92,112].forEach((h,i)=>{o+=`<rect x="${60+i*48}" y="${130-h}" width="34" height="${h}" rx="6" fill="${i==5?'#ff6f59':'#e6f5c8'}" opacity="${.55+i*.08}"/>`});o+='<path d="M50 112 C150 104 230 72 340 24" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="6 6"/><path d="M332 18l14 4-8 12" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';return o},
+tree:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';const N=[[200,22],[120,62],[280,62],[70,108],[160,108],[240,108],[330,108],[40,138],[110,138],[300,138],[360,138]];const E=[[0,1,1],[0,2,0],[1,3,1],[1,4,1],[2,5,1],[2,6,1],[3,7,0],[3,8,1],[6,9,1],[6,10,0]];E.forEach(([a,b,s])=>{o+=`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="${s?'#ffd166':'#7fd8bf'}" stroke-width="${s?3.5:2}" stroke-dasharray="${s?'':'5 5'}"/>`});N.forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#00463c" stroke="#e6f5c8" stroke-width="2.5"/>`});return o}
+};
+const cards=[
+{a:"insurance",h:"Car Insurance Claim Prediction",m:"Data Intensive Computing course project · team of 3",b:[
+"Preprocessed the Car Insurance Claim dataset with age and driving-experience binning, outlier detection, correlation analysis and PCA, then ran EDA with regression significance tests and clustering.",
+"Trained decision tree and random forest claim classifiers and compared them with the team's logistic regression, XGBoost and k-NN models.",
+"Built the Gold layer of a Databricks Bronze–Silver–Gold pipeline on Delta tables and trained a Spark MLlib model on it."],t:["Python","Pandas","Apache Spark","Spark MLlib","Databricks","Delta Lake"]},
+{a:"dl",h:"Deep Learning and Neural Networks",m:"Machine Learning course projects",b:[
+"Built CNN and LSTM binary classifiers in PyTorch for 60x30 depth images loaded from Excel files with Pandas, and compared the two.",
+"Wrote a backpropagation network for MNIST digits, an RBF network with k-means centers, and a competitive-learning image compressor from scratch in NumPy, with no ML libraries."],t:["PyTorch","NumPy","Pandas","Google Colab"]},
+{a:"backme",h:"BackMe",m:"Income-share scholarship startup · co-founder · team of 4",b:[
+"A marketplace where investors fund part of a student's college costs in exchange for a share of future salary, with nothing owed if the student does not find a job. Also pitched as a corporate social responsibility channel.",
+"Live web platform with an AI chat assistant for investors. Applying to UB's Panasci Technology Entrepreneurship Competition."],t:["Python","FastAPI","Gemini API"],l:["Visit BackMe","https://backme-ym8i.onrender.com/"]},
+{a:"tree",h:"Capacitated Tree Cover Implementation",m:"Research onboarding project",b:[
+"Implemented a 2024 approximation algorithm from the paper: fractional LP solution, 2/3 rounding into tree components, and splitting overloaded trees into a valid forest.",
+"Tested the paper's claims in code, including its integrality-gap example, and designed a hybrid split for a case where first-fit splitting breaks the load limit."],t:["Python","Linear programming","Union-find"]}
+];
+document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art[c.a]()}</svg></div><div class="cbody"><h3>${c.h}</h3><div class="meta">${c.m}</div>${c.b.map(x=>`<p>${x}</p>`).join('')}<div class="tags">${c.t.map(x=>`<span>${x}</span>`).join('')}</div>${c.l?`<a class="go" href="${c.l[1]}">${c.l[0]} →</a>`:''}</div></article>`).join('');
+const mini=[
+{h:"Multi-Agent AI Stock Analysis Dashboard",m:"Finance and web-search agents that pull market data and write structured stock analysis. Written up on Medium.",t:["Python","Streamlit","FastAPI","Groq"],l:["Read on Medium","https://medium.com/@pranjal.singh2303"]},
+{h:"PoetryGPT",m:"A character-level Transformer with multi-head self-attention, residual connections, layer normalization and GELU, trained to generate poetry.",t:["Python","PyTorch","Transformers"]}
+];
+document.getElementById('mini').innerHTML=mini.map(c=>`<article class="card"><div class="cbody"><h3>${c.h}</h3><p class="meta" style="margin-top:8px">${c.m}</p><div class="tags">${c.t.map(x=>`<span>${x}</span>`).join('')}</div>${c.l?`<a class="go" href="${c.l[1]}">${c.l[0]} →</a>`:''}</div></article>`).join('');
+
+/* awards */
+const awards=[["1,000+","DSA and competitive-programming problems solved, mostly in C++"],["100","AlgoExpert interview questions completed, with certificate"],["319","GRE score, with 168 in Quantitative"],["2017","Qualified JEE Main"]];
+document.getElementById('awards').innerHTML=awards.map(a=>`<div class="award"><strong>${a[0]}</strong><span>${a[1]}</span></div>`).join('');
+
+/* courses */
+const terms=[
+{h:"Fall 2026",c:"#7fd8bf",l:[
+["Introduction to Machine Learning (CSE 574)","Perceptrons, backpropagation, RBF networks, competitive learning, CNNs and LSTMs, mostly built from scratch"],
+["Analysis of Algorithms (CSE 431/531)","Greedy algorithms with exchange-argument proofs, scheduling, caching, heaps and Huffman coding"],
+["Data Intensive Computing (CSE 587)","Regression, clustering, classifiers, Hadoop and Spark, and a Databricks medallion pipeline"],
+["Computer Security (CSE 565)","Cryptography, authentication, SQL injection labs, and survey papers on LLM security and AI agent security"]]},
+{h:"Spring 2027",c:"#ffd166",l:[
+["Deep Learning (CSE 676)","The next step after CSE 574"],
+["Reinforcement Learning (CSE 546)","Part of my AI and ML track"],
+["Operating Systems","Systems depth for software engineering"]]},
+{h:"Planned",c:"#ff6f59",l:[
+["Natural Language Processing and Text Mining","My planned capstone choice in the AI and ML track"]]}
+];
+document.getElementById('terms').innerHTML=terms.map(t=>`<div class="term"><h3><i style="background:${t.c}"></i>${t.h}</h3><ul class="items">${t.l.map(c=>`<li style="display:block"><b>${c[0]}</b><span>${c[1]}</span></li>`).join('')}</ul></div>`).join('');
+
+/* skills */
+const skills=[
+["Languages",["C++","Python","C","SQL","JavaScript"]],
+["Machine learning and AI",["PyTorch","scikit-learn","NumPy","Pandas","Matplotlib","CNN","LSTM","MLP","RBF networks","Audio processing","Transformers","LLMs","RAG","Agentic AI","Gemini API"]],
+["Big data",["Apache Hadoop","Apache Spark","PySpark","Spark MLlib","Databricks","Delta Lake","ETL pipelines"]],
+["Algorithms and optimization",["Data structures and algorithms","Graph algorithms","Approximation algorithms","Linear programming","Integer programming","Gurobi","SciPy"]],
+["Backend and tools",["REST APIs","FastAPI","Oracle SQL","Linux and Unix","Git","GitHub","Streamlit","Render","Jupyter","Google Colab","VS Code"]]
+];
+document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div class="sk"><h3>${s[0]}</h3><div class="tags">${s[1].map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
