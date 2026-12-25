@@ -191,6 +191,29 @@ footer h2{color:#fff;font-size:clamp(36px,5vw,60px)}
 footer p{color:#cfe3d8;font-size:18px;max-width:56ch}
 footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;border-top:1px solid rgba(230,245,200,.14)}
 
+.who{display:flex;align-items:center;gap:18px;margin-bottom:6px}
+.me{width:96px;height:96px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--lime);box-shadow:0 0 0 6px rgba(230,245,200,.14)}
+.me.ph{display:grid;place-items:center;background:var(--lime);color:#00463c;font:800 32px "Inter Tight",sans-serif}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 14px}
+.kpis div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpis b{display:block;font:800 20px/1.1 "Inter Tight",sans-serif;color:var(--deep)}
+.kpis span{display:block;font-size:12.5px;color:var(--soft);line-height:1.35;margin-top:4px}
+.golinks{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;gap:8px 20px}
+.golinks .go{margin-top:0;padding-top:0}
+.cbtn{font:inherit;font-weight:600;cursor:pointer;background:transparent}
+#askbtn{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;background:#00463c;color:#e6f5c8;border:2px solid #e6f5c8;border-radius:999px;padding:12px 18px;font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 12px 30px -12px rgba(0,40,32,.6);min-height:44px}
+#askbtn:focus-visible,#askbox button:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+#askbox{position:fixed;right:20px;bottom:84px;z-index:30;width:min(360px,calc(100vw - 40px));max-height:min(520px,70vh);display:none;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px -20px rgba(0,40,32,.55);overflow:hidden}
+#askbox.on{display:flex}
+#askbox header{background:#00463c;color:#fff;padding:14px 16px}
+#askbox header b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px}
+#askbox header span{font-size:12.5px;color:#cfe3d8}
+#asklog{padding:14px 16px;overflow:auto;flex:1;font-size:15px}
+#asklog p{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:var(--panel)}
+#asklog p.q{background:#e6f5c8;color:#00463c;margin-left:30px}
+#askchips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 14px}
+#askchips button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 12px;font:500 13.5px Inter,sans-serif;cursor:pointer;min-height:36px}
+@media(max-width:600px){.me{width:76px;height:76px}.kpis b{font-size:17px}}
 @media(max-width:980px){.hgrid,.feature{grid-template-columns:minmax(0,1fr)}.terms{grid-template-columns:minmax(0,1fr)}.awards{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .row{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .row div:nth-child(3){border-left:0}.stats .row div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media(max-width:860px){
 .stops{grid-template-columns:minmax(0,1fr)}
@@ -215,13 +238,14 @@ footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;borde
 <header class="hero band" id="top"><div class="wrap hgrid">
 <div>
 <div class="open"><span class="pulse"></span>Open to Summer 2027 internships</div>
-<h1>Pranjal <span>Singh</span></h1>
+<div class="who"><img class="me" src="photo.jpg" alt="Pranjal Singh" width="96" height="96" onerror="this.outerHTML='<span class=&quot;me ph&quot; aria-hidden=&quot;true&quot;>PS</span>'"><h1>Pranjal <span>Singh</span></h1></div>
 <div class="role">Software engineer · Algorithms and ML researcher</div>
 <p class="intro">M.S. Computer Science student at the University at Buffalo. I spent two years building enterprise banking software at Infosys Finacle, and I now research optimization algorithms and speech machine learning.</p>
 <div class="btns">
 <a class="btn fill" href="mailto:psingh68@buffalo.edu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
 <a class="btn" href="https://linkedin.com/in/alogicgeek"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4V9.5Z"/></svg>LinkedIn</a>
 <a class="btn" href="https://github.com/pranj-mach"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>GitHub</a>
+<a class="btn" href="resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Resume</a>
 </div>
 <div class="mail">psingh68@buffalo.edu · Buffalo, NY</div>
 </div>
@@ -244,6 +268,7 @@ footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;borde
 <ul class="items">
 <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="15" r="2"/><path d="M6.5 17.5 11 6.8M13.6 6.2l4.4 7.2M7 19h10"/></svg></span><div><b>Campus sensor routing research</b><span>Leading my project with Prof. Kelin Luo, aiming for a conference paper. Poster at UB Demo Day in December 2026 and a faculty presentation in January 2027.</span></div></li>
 <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></svg></span><div><b>Audio ML research team</b><span>Studying speech through waveforms and mel spectrograms, how noise at different SNR levels changes them, and how text-to-speech, voice conversion and voice cloning differ.</span></div></li>
+<li><span class="ico"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></svg></span><div><b>Hanman</b><span>Building a personal assistant over winter break that nudges me when I skip what I planned, in my own cloned voice.</span></div></li>
 <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><div><b>BackMe</b><span>Co-founding an income-share scholarship startup with a team of four.</span></div></li>
 </ul>
 </div>
@@ -301,7 +326,7 @@ footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;borde
 
 <section class="band alt" id="projects"><div class="wrap">
 <h2>Projects</h2>
-<p class="lead">Things I have built, from big data pipelines to neural networks written from scratch.</p>
+<p class="lead">Things I have built, from speech analysis and a personal assistant to big data pipelines and neural networks written from scratch.</p>
 <div class="cards" id="cards"></div>
 <div class="mini" id="mini"></div>
 </div></section>
@@ -336,9 +361,19 @@ footer .fine{font-size:13px;color:#8fbfaf;margin-top:40px;padding-top:20px;borde
 <a class="btn" href="https://linkedin.com/in/alogicgeek">LinkedIn</a>
 <a class="btn" href="https://github.com/pranj-mach">GitHub</a>
 <a class="btn" href="https://medium.com/@pranjal.singh2303">Medium</a>
+<button class="btn cbtn" id="copymail" type="button">Copy email</button>
+<a class="btn" id="resview" href="resume.pdf" hidden>View resume</a>
+<a class="btn" id="resdl" href="resume.pdf" download="Pranjal_Singh_Resume.pdf" hidden>Download resume</a>
 </div>
 <div class="fine">Pranjal Singh · Buffalo, NY · Updated December 2026</div>
 </div></footer>
+<button id="askbtn" type="button" aria-expanded="false" aria-controls="askbox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Ask about me</button>
+<div id="askbox" role="dialog" aria-label="Quick answers about Pranjal">
+<header><b>Ask about Pranjal</b><span>Quick answers written by me, not a live AI (yet)</span></header>
+<div id="asklog" aria-live="polite"><p>Hi! Pick a question below and I'll answer.</p></div>
+<div id="askchips"></div>
+</div>
+
 
 <script>
 {
@@ -395,7 +430,7 @@ const jobs=[
 "Implemented the Rockel-Wolff (2024) capacitated tree cover 3-approximation end to end: a greedy LP solver with union-find, 2/3-threshold rounding and tree splitting.",
 "Found that the paper's first-fit split could violate load limits, designed a hybrid splitting method, and presented my analysis and code to Prof. Luo."],t:["Python","Linear programming","Approximation algorithms","Gurobi"]},
 {w:"Dec 2026 – Present",h:"Audio ML Research Team, University at Buffalo",p:"Buffalo, NY",r:"Research Member, speech and audio ML",c:"#0a7d6b",m:"AU",b:[
-"Analyzing speech with waveforms and mel spectrograms in Python, and measuring how noise added at controlled signal-to-noise ratios changes both.",
+"Analyzing speech with waveforms and mel spectrograms in Python (librosa), and measuring how noise added at 20, 10 and 0 dB signal-to-noise ratio changes both. Code on GitHub: speech-audio-basics.",
 "Studying text-to-speech, voice conversion and voice cloning, and presenting how they differ to the team."],t:["Python","NumPy","Audio processing"]},
 {w:"Dec 2024 – May 2025",h:"Indian Institute of Information Technology Allahabad",p:"Prayagraj, India",r:"AI Research Intern (part-time, faculty-supervised)",c:"#3d4e9c",m:"IIIT",b:[
 "Built Python prototypes for agentic AI and PDF-based retrieval-augmented generation (RAG) workflows with FastAPI and LLM tools.",
@@ -417,24 +452,32 @@ const art={
 insurance:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';[["#c98a52",28,"Bronze"],["#c9d2d6",64,"Silver"],["#e9c46a",100,"Gold"]].forEach((l,i)=>{o+=`<rect x="${40+i*14}" y="${l[1]}" width="${300-i*28}" height="26" rx="8" fill="${l[0]}" opacity="${.85+i*.05}"/><text x="${54+i*14}" y="${l[1]+18}" font-size="13" font-weight="700" fill="#1b1b1b" font-family="Inter,sans-serif">${l[2]}</text>`});for(let i=0;i<9;i++)o+=`<circle cx="${352-i*4}" cy="${20+i*14}" r="3" fill="#e6f5c8" opacity="${.3+i*.07}"/>`;return o},
 dl:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';const L=[[4,70],[6,160],[6,240],[2,330]];const P=L.map(([c,x])=>Array.from({length:c},(_,i)=>[x,75+(i-(c-1)/2)*22]));for(let a=0;a<P.length-1;a++)P[a].forEach(p=>P[a+1].forEach(q=>{o+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="#7fd8bf" stroke-opacity=".28"/>`}));P.forEach((col,a)=>col.forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="${a==3?'#ff6f59':'#00463c'}" stroke="#e6f5c8" stroke-width="2.5"/>`}));return o},
 backme:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';[30,46,58,76,92,112].forEach((h,i)=>{o+=`<rect x="${60+i*48}" y="${130-h}" width="34" height="${h}" rx="6" fill="${i==5?'#ff6f59':'#e6f5c8'}" opacity="${.55+i*.08}"/>`});o+='<path d="M50 112 C150 104 230 72 340 24" fill="none" stroke="#ffd166" stroke-width="3" stroke-dasharray="6 6"/><path d="M332 18l14 4-8 12" fill="none" stroke="#ffd166" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>';return o},
+audio:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';for(let i=0;i<120;i++){const x=20+i*1.5,a=Math.abs(Math.sin(i*.37)*Math.sin(i*.09))*42+(i%40<6?0:4);o+=`<line x1="${x}" y1="${75-a}" x2="${x}" y2="${75+a}" stroke="#e6f5c8" stroke-opacity=".8"/>`}for(let c=0;c<26;c++)for(let r=0;r<10;r++){const v=Math.abs(Math.sin(c*.6+r*.4))*Math.exp(-r*.18);o+=`<rect x="${210+c*7}" y="${130-r*11}" width="6" height="10" fill="${v>.55?'#ffd166':v>.3?'#7fd8bf':'#0f5f52'}" opacity="${.4+v*.6}"/>`}return o},
+hanman:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';[["7:00",1],["9:00",1],["13:00",0],["15:00",2]].forEach((t,i)=>{const y=24+i*30;o+=`<text x="40" y="${y+14}" font-size="15" font-weight="700" fill="${t[1]==0?'#ff6f59':'#e6f5c8'}" font-family="Inter,sans-serif">${t[0]}</text><rect x="100" y="${y}" width="${150-i*12}" height="20" rx="6" fill="${t[1]==1?'#7fd8bf':t[1]==0?'#ff6f59':'#0f5f52'}" opacity="${t[1]==2?.9:.85}"/>`});o+='<rect x="276" y="38" width="96" height="74" rx="14" fill="#e6f5c8"/><path d="M324 56c-10 0-15 8-15 16v10l-5 6h40l-5-6V72c0-8-5-16-15-16z" fill="#00463c"/><circle cx="324" cy="94" r="4" fill="#00463c"/><circle cx="360" cy="46" r="9" fill="#ff6f59"/>';return o},
 tree:()=>{let o='<rect width="400" height="150" fill="#00463c"/>';const N=[[200,22],[120,62],[280,62],[70,108],[160,108],[240,108],[330,108],[40,138],[110,138],[300,138],[360,138]];const E=[[0,1,1],[0,2,0],[1,3,1],[1,4,1],[2,5,1],[2,6,1],[3,7,0],[3,8,1],[6,9,1],[6,10,0]];E.forEach(([a,b,s])=>{o+=`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="${s?'#ffd166':'#7fd8bf'}" stroke-width="${s?3.5:2}" stroke-dasharray="${s?'':'5 5'}"/>`});N.forEach(p=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#00463c" stroke="#e6f5c8" stroke-width="2.5"/>`});return o}
 };
 const cards=[
+{a:"hanman",h:"Hanman",m:"Personal accountability assistant · in progress",b:[
+"Takes my daily plan, watches the clock and nudges me on my iPhone and Mac when a planned task slips past its time, then logs whether I did it.",
+"Building it in steps: a FastAPI server, a SQLite store of tasks and check-ins, a scheduler that checks every minute, and push notifications through ntfy. Next come spoken nudges in my own voice, cloned with XTTS-v2, and Google Calendar and Gmail."],k:[["8","build steps, one at a time"],["2","devices: iPhone and Mac"],["Next","spoken nudges in my own cloned voice"]],t:["Python","FastAPI","SQLite","ntfy","XTTS-v2"],ls:[["View code","https://github.com/pranj-mach/hanman"]]},
+{a:"audio",h:"Speech Under Noise",m:"Audio ML research team project",b:[
+"Analyzed a 15-second speech clip at 16 kHz with its waveform and an 80-band mel spectrogram (1,024-point FFT, 256-sample hop), and checked how speech and pauses show up in each.",
+"Added white Gaussian noise at 20, 10 and 0 dB SNR, verified the measured SNR, and compared all four versions on one shared dB scale so the rising noise floor is visible. Also made a deck on how text-to-speech, voice conversion and voice cloning differ."],k:[["16 kHz","speech clip, 15 seconds"],["80","mel bands"],["3","noise levels: 20, 10, 0 dB SNR"]],t:["Python","librosa","NumPy","Matplotlib","Signal processing"],ls:[["View code","https://github.com/pranj-mach/speech-audio-basics"],["TTS vs VC vs cloning deck","https://github.com/pranj-mach/speech-audio-basics/blob/main/TTS_VC_Cloning.pptx"]]},
 {a:"insurance",h:"Car Insurance Claim Prediction",m:"Data Intensive Computing course project · team of 3",b:[
 "Preprocessed the Car Insurance Claim dataset with age and driving-experience binning, outlier detection, correlation analysis and PCA, then ran EDA with regression significance tests and clustering.",
 "Trained decision tree and random forest claim classifiers and compared them with the team's logistic regression, XGBoost and k-NN models.",
-"Built the Gold layer of a Databricks Bronze–Silver–Gold pipeline on Delta tables and trained a Spark MLlib model on it."],t:["Python","Pandas","Apache Spark","Spark MLlib","Databricks","Delta Lake"]},
+"Built the Gold layer of a Databricks Bronze–Silver–Gold pipeline on Delta tables and trained a Spark MLlib model on it."],k:[["5","claim models compared"],["3","pipeline layers: Bronze, Silver, Gold"],["3","people on the team"]],t:["Python","Pandas","Apache Spark","Spark MLlib","Databricks","Delta Lake"]},
 {a:"dl",h:"Deep Learning and Neural Networks",m:"Machine Learning course projects",b:[
 "Built CNN and LSTM binary classifiers in PyTorch for 60x30 depth images loaded from Excel files with Pandas, and compared the two.",
-"Wrote a backpropagation network for MNIST digits, an RBF network with k-means centers, and a competitive-learning image compressor from scratch in NumPy, with no ML libraries."],t:["PyTorch","NumPy","Pandas","Google Colab"]},
+"Wrote a backpropagation network for MNIST digits, an RBF network with k-means centers, and a competitive-learning image compressor from scratch in NumPy, with no ML libraries."],k:[["60×30","depth images classified"],["2","PyTorch models: CNN and LSTM"],["3","networks built from scratch"]],t:["PyTorch","NumPy","Pandas","Google Colab"]},
 {a:"backme",h:"BackMe",m:"Income-share scholarship startup · co-founder · team of 4",b:[
 "A marketplace where investors fund part of a student's college costs in exchange for a share of future salary, with nothing owed if the student does not find a job. Also pitched as a corporate social responsibility channel.",
-"Live web platform with an AI chat assistant for investors. Applying to UB's Panasci Technology Entrepreneurship Competition."],t:["Python","FastAPI","Gemini API"],l:["Visit BackMe","https://backme-ym8i.onrender.com/"]},
+"Live web platform with an AI chat assistant for investors. Applying to UB's Panasci Technology Entrepreneurship Competition."],k:[["4","co-founders"],["Live","web platform"],["AI","chat assistant for investors"]],t:["Python","FastAPI","Gemini API"],ls:[["Visit BackMe","https://backme-ym8i.onrender.com/"]]},
 {a:"tree",h:"Capacitated Tree Cover Implementation",m:"Research onboarding project",b:[
 "Implemented a 2024 approximation algorithm from the paper: fractional LP solution, 2/3 rounding into tree components, and splitting overloaded trees into a valid forest.",
-"Tested the paper's claims in code, including its integrality-gap example, and designed a hybrid split for a case where first-fit splitting breaks the load limit."],t:["Python","Linear programming","Union-find"]}
+"Tested the paper's claims in code, including its integrality-gap example, and designed a hybrid split for a case where first-fit splitting breaks the load limit."],k:[["3×","approximation guarantee"],["2/3","LP rounding threshold"],["1","hybrid split I designed"]],t:["Python","Linear programming","Union-find"]}
 ];
-document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art[c.a]()}</svg></div><div class="cbody"><h3>${c.h}</h3><div class="meta">${c.m}</div>${c.b.map(x=>`<p>${x}</p>`).join('')}<div class="tags">${c.t.map(x=>`<span>${x}</span>`).join('')}</div>${c.l?`<a class="go" href="${c.l[1]}">${c.l[0]} →</a>`:''}</div></article>`).join('');
+document.getElementById('cards').innerHTML=cards.map(c=>`<article class="card"><div class="art"><svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art[c.a]()}</svg></div><div class="cbody"><h3>${c.h}</h3><div class="meta">${c.m}</div>${c.k?`<div class="kpis">${c.k.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>`:''}${c.b.map(x=>`<p>${x}</p>`).join('')}<div class="tags">${c.t.map(x=>`<span>${x}</span>`).join('')}</div>${c.ls?`<div class="golinks">${c.ls.map(l=>`<a class="go" href="${l[1]}">${l[0]} →</a>`).join('')}</div>`:''}</div></article>`).join('');
 const mini=[
 {h:"Multi-Agent AI Stock Analysis Dashboard",m:"Finance and web-search agents that pull market data and write structured stock analysis. Written up on Medium.",t:["Python","Streamlit","FastAPI","Groq"],l:["Read on Medium","https://medium.com/@pranjal.singh2303"]},
 {h:"PoetryGPT",m:"A character-level Transformer with multi-head self-attention, residual connections, layer normalization and GELU, trained to generate poetry.",t:["Python","PyTorch","Transformers"]}
@@ -464,11 +507,33 @@ document.getElementById('terms').innerHTML=terms.map(t=>`<div class="term"><h3><
 /* skills */
 const skills=[
 ["Languages",["C++","Python","C","SQL","JavaScript"]],
-["Machine learning and AI",["PyTorch","scikit-learn","NumPy","Pandas","Matplotlib","CNN","LSTM","MLP","RBF networks","Audio processing","Transformers","LLMs","RAG","Agentic AI","Gemini API"]],
+["Machine learning and AI",["PyTorch","scikit-learn","NumPy","Pandas","Matplotlib","CNN","LSTM","MLP","RBF networks","Audio processing","librosa","Transformers","LLMs","RAG","Agentic AI","Gemini API"]],
 ["Big data",["Apache Hadoop","Apache Spark","PySpark","Spark MLlib","Databricks","Delta Lake","ETL pipelines"]],
 ["Algorithms and optimization",["Data structures and algorithms","Graph algorithms","Approximation algorithms","Linear programming","Integer programming","Gurobi","SciPy"]],
 ["Backend and tools",["REST APIs","FastAPI","Oracle SQL","Linux and Unix","Git","GitHub","Streamlit","Render","Jupyter","Google Colab","VS Code"]]
 ];
+/* copy email, resume */
+const cm=document.getElementById('copymail');
+cm.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('psingh68@buffalo.edu');cm.textContent='Copied!'}catch(e){cm.textContent='psingh68@buffalo.edu'}setTimeout(()=>cm.textContent='Copy email',2500)});
+fetch('resume.pdf',{method:'HEAD'}).then(r=>{if(r.ok){document.getElementById('resview').hidden=false;document.getElementById('resdl').hidden=false}}).catch(()=>{});
+
+/* ask about me */
+const qa=[
+["Are you looking for internships?","Yes. I'm looking for Summer 2027 software engineering, machine learning or applied research internships in the US. Email psingh68@buffalo.edu."],
+["What is your research?","I research campus sensor routing with Prof. Kelin Luo: how few maintenance teams it takes to service every sensor on UB North Campus. My integer solution with Gurobi is within 3.9% of the proven optimum."],
+["What do you do on the audio team?","I analyze speech with waveforms and mel spectrograms, measure how noise at 20, 10 and 0 dB SNR changes them, and study text-to-speech, voice conversion and voice cloning."],
+["What is Hanman?","My winter-break project: a personal assistant that takes my daily plan and nudges me on my iPhone and Mac when I skip something. Next it will speak in my own cloned voice."],
+["Where have you worked?","Two years at EdgeVerve Systems (Infosys Finacle) in Bengaluru, building wealth-management banking software in C/C++, Oracle SQL and Unix. I was promoted to Product Developer after 19 months."],
+["What are your strongest skills?","Data structures and algorithms in C++ (1,000+ problems solved), backend systems, optimization with LP and Gurobi, and Python for ML and data pipelines."],
+["Where do you study?","M.S. Computer Science at the University at Buffalo (expected Feb 2028), after a B.Tech in Electronics and Communication from LNMIIT, Jaipur."],
+["How can I reach you?","Email psingh68@buffalo.edu, or find me on LinkedIn at linkedin.com/in/alogicgeek."]
+];
+const ab=document.getElementById('askbtn'),ax=document.getElementById('askbox'),al=document.getElementById('asklog'),ac=document.getElementById('askchips');
+ac.innerHTML=qa.map((x,i)=>`<button type="button" data-i="${i}">${x[0]}</button>`).join('');
+ab.addEventListener('click',()=>{const on=ax.classList.toggle('on');ab.setAttribute('aria-expanded',on)});
+ac.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=qa[+b.dataset.i];const q=document.createElement('p');q.className='q';q.textContent=x[0];const a=document.createElement('p');a.textContent=x[1];al.append(q,a);al.scrollTop=al.scrollHeight});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&ax.classList.contains('on')){ax.classList.remove('on');ab.setAttribute('aria-expanded',false);ab.focus()}});
+
 document.getElementById('skillgrid').innerHTML=skills.map(s=>`<div class="sk"><h3>${s[0]}</h3><div class="tags">${s[1].map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
 }
 </script>
